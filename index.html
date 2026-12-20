@@ -143,7 +143,7 @@ function Tracker(){
         <input value={q} onChange={e=>setQ(e.target.value)} placeholder="Buscar operación, cliente, régimen…" aria-label="Buscar" className="ml-auto w-full sm:w-64 px-3 py-2 rounded-lg text-sm" style={{background:'var(--bg)',border:'1px solid var(--line)',color:'var(--ink)'}}/>
       </div>
       <div className="scroll-x"><table className="w-full text-sm min-w-[860px]">
-        <thead><tr className="text-left mute" style={{borderBottom:'1px solid var(--line)'}}>{["ID / Operación","Cliente","Modalidad","Régimen","ETA / Cut-off","Estado","Próxima acción"].map(h=><th key={h} className="py-2 pr-3 font-medium">{h}</th>)}</tr></thead>
+        <thead><tr className="text-left mute" style={{borderBottom:'1px solid var(--line)'}}>{["ID / Operación","Cliente","Modalidad","Régimen","ETA","Estado","Próxima acción"].map(h=><th key={h} className="py-2 pr-3 font-medium">{h}</th>)}</tr></thead>
         <tbody>{rows.map(r=><tr key={r[0]} style={{borderBottom:'1px solid var(--line)'}}>
           <td className="py-3 pr-3 font-medium">{r[0]}</td><td className="pr-3">{r[1]}</td><td className="pr-3">{r[2]}</td><td className="pr-3">{r[3]}</td><td className="pr-3">{r[4]}</td>
           <td className="pr-3"><span className={"badge "+(BADGE[r[5]]||"b-t")}>{r[5]}</span></td><td className="mute">{r[6]}</td></tr>)}
