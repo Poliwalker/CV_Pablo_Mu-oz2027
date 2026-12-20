@@ -85,13 +85,12 @@ window.SITE = {
   // Columnas: [ ID, Cliente, Modalidad, Régimen, ETA / Cut-off, Estado, Próxima acción ]
   // Estados válidos (deben escribirse igual): En tránsito, Arribado, Oficializado, Liberado
   ROWS: [
-    ["OP-2401", "Retail Ezeiza", "Aéreo", "IC04", "ETA 22/12", "En tránsito", "Monitorear arribo y preparar documentación"],
-    ["OP-2402", "Cuenta Industrial A", "Marítimo", "IC04", "ETA 19/12", "Arribado", "Validar BL y solicitar turno de descarga"],
-    ["OP-2404", "Cuenta Industrial A", "Marítimo", "IT14", "ETA 27/12", "En tránsito", "Controlar plazo de tránsito"],
-    ["OP-2405", "Retail Ezeiza", "Aéreo", "IC06", "ETA 18/12", "Liberado", "Coordinar retiro y cierre del legajo"],
-    ["OP-2406", "Automotriz B", "Terrestre", "COD", "Cut-off 23/12", "Oficializado", "Cargar COD ante entidad certificante"],
-    ["OP-2407", "Cuenta Industrial C", "Marítimo", "IC05", "ETA 21/12", "Arribado", "Oficializar y seguir canal asignado"],
-    ["OP-2408", "Retail Ezeiza", "Aéreo", "IC04", "ETA 29/12", "En tránsito", "Validar HAWB y factura comercial"],
+    ["OP-2401", "Cliente C", "Aéreo", "IC04", "ETA 22/12", "En tránsito", "Monitorear arribo y preparar documentación"],
+    ["OP-2402", "Shop B", "Marítimo", "IC04", "ETA 19/12", "Arribado", "Validar BL y solicitar turno de descarga"],
+    ["OP-2404", "Industria A", "Marítimo", "IT14", "ETA 27/12", "En tránsito", "Controlar plazo de tránsito"],
+    ["OP-2405", "Shop B", "Aéreo", "IC06", "ETA 18/12", "Liberado", "Coordinar retiro y cierre del legajo"],
+    ["OP-2407", "industria A", "Terrestre", "IC05", "ETA 21/12", "Arribado", "Oficializar, ver canal"],
+    ["OP-2408", "cliente C", "Aéreo", "IC04", "ETA 29/12", "En tránsito", "Validar HAWB y factura comercial"],
   ],
   DEMO_NOTE: "Vista demostrativa con datos ficticios anonimizados.",
 
