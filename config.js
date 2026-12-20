@@ -29,16 +29,16 @@ window.SITE = {
   NAME: "Pablo Daniel Muñoz",
   HEADLINE: "Técnico Superior en Aduanas | Operador SIM Semi Senior | Ejecutivo de Comercio Exterior",
   LOCATION: "Florencio Varela, GBA",
-  SUMMARY: "Especialista en gestión documental, operativa aduanera y coordinación logística internacional (marítima, aérea y terrestre). Foco en regímenes de importación a consumo, temporales, tránsitos y exportación para cuentas industriales y retail, previniendo demoras, rectificaciones y extracostos en terminal.",
+  SUMMARY: "Especialista en gestión documental, operativa aduanera, operaciones en SIM / KIT MARIA SIDOM-MISIM y seguimientos de embarques (marítimos, aéreos y terrestres). Realizo la gestión de importaciones definitivas, temporales, tránsitos aduaneros y exportación para clientes con grandes volumenes de operacones, previniendo errores aduaneros,extracostos, costos en demoras por devolución de contenedores y extracostos en terminal priorizando los plazos.",
   FOOTER_TEXT: "Pablo Daniel Muñoz — Comercio Exterior & Aduana",
 
   /* ---------- 3. KPIs (tarjetas destacadas) ---------- */
   // [ valor grande, descripción ]
   KPIS: [
     ["1.200+", "Despachos oficializados y liberados en tiempo y forma"],
-    ["500+", "Operaciones gestionadas en GENAO-COMEX"],
-    ["3 modalidades", "Marítima, aérea y terrestre"],
-    ["IA aplicada", "Automatización de cargas masivas en SIDOM"],
+    ["500+", "Operaciones gestionadas con exito en GENAO-COMEX"],
+    ["Seguimiento de cargas", "Marítimas, aéreas y terrestres"],
+    ["IA aplicada", "Automatización de cargas masivas en SIDOM aplicando IA para maximizar tiempos"],
   ],
 
   /* ---------- 4. EXPERIENCIA PRINCIPAL (timeline) ---------- */
@@ -52,9 +52,10 @@ window.SITE = {
         "1.200+ despachos oficializados y liberados en tiempo y forma para cuentas como Interbaires S.A. (Free Shop Internacional de Ezeiza), Taranto S.A. y Alstom Argentina, mitigando extracostos de terminal, almacenaje y rectificaciones.",
         "Gestión y carga de Certificados de Origen Digitales (COD) ante la CERA para JTEKT (exportación de sensores para volantes de dirección).",
         "Control documental exhaustivo y trazabilidad integral (importación a consumo, temporales y tránsitos).",
-        "Articulación directa con navieras, agentes de carga, importadores, exportadores y proveedores para destrabar desvíos.",
-        "Operación en KIT María, SINTIA, SIDOM, MI SIM y Malvina ATA, junto con Excel, Google Sheets y DUX.",
-        "Implementación de herramientas de IA para automatizar cargas masivas de despachos extensos en SIDOM.",
+        "Trato diario de forma directa con navieras, agentes de carga, importadores, exportadores y proveedores para trabajar mancomunadamente para que las cargas arriben y salgan de zona primaria de forma eficiente y eficaz.",
+        "Operación en KIT María, SINTIA, SIDOM, MISIM y Malvina modulo ATA, junto con paquete office, herramientas de google y gestión de pagos en DUX.",
+        "Implementación de herramientas de IA para automatizar cargas masivas de despachos extensos en SIDOM, doble control en operaciones extensas y determinar datos de forma presisa para poder maximizar el tiempo con las operaciones de los clientes",
+        "Reporte diario de las operaciones aduaneras en transito, seguimiento de MANI, gestión de turnos, liberación con trasporte propio o puesto por el cliente" 
       ],
     },
     {
@@ -62,11 +63,11 @@ window.SITE = {
       c: "GENAO-COMEX",
       d: "Jun 2023 – Dic 2024",
       p: [
-        "500+ operaciones gestionadas y liberadas en tiempo y forma (despachos de importación, permisos de embarque y temporales) para cuentas industriales como Ampacet South America y Plaquimet S.A.",
-        "Monitoreo preventivo de arribos marítimos y seguimiento multimodal para evitar demoras y almacenajes.",
+        "500+ operaciones gestionadas y liberadas en tiempo y forma (despachos de importación, permisos de embarque y temporales) para el importador/exportador Ampacet South America (lider en insumos plasticos) y Plaquimet S.A.",
+        "Monitoreo preventivo de arribos marítimos y seguimiento total para evitar demoras en el puerto o deposito y extracostos generados por demora por errores en la documentación",
         "Validación documental (BL, CRT, HAWB, factura comercial, packing list, certificados de origen).",
-        "Oficialización en SIM (IC04, IC05, IC06, IT14, IT15, IT16), autorizaciones temporales y presentaciones ante AAE, CERA, Aduana y UTV.",
-        "Control de exportaciones de punta a punta (hoja valor, CTIT, certificados de origen y permisos de embarque) asegurando ingreso dentro del cut-off.",
+        "Oficialización en SIM (IC04, IC05, IC06, IT14, IT15, IT16), autorizaciones temporales para terceros paises y AAE; presentaciones ante CACIPRA, CERA, Aduana y UTV.",
+        "Control de exportaciones de punta a punta (ingreso a depósito, comunicación con ATA para emitir los PE y control de los MIC/CRT, gestión de certificados de origen ante las respectivas camaras, tirar canal, control de precumplido/cumplido) asegurando ingreso dentro del cut-off o cumplir con los plazos comerciales entre el cliente y el comprador.",
       ],
     },
   ],
@@ -77,7 +78,7 @@ window.SITE = {
     ["Logística", "Mapuesa S.A.", "Ene 2023 – Jun 2023", "Abastecimiento continuo de locales en AMBA e interior, control de stock y armado de pedidos."],
     ["Control de Mercaderías", "Trapal S.R.L.", "May 2016 – Dic 2022", "Verificación documental y física en recepción mayorista."],
     ["Fletero / Logística de Distribución", "Mayorista El Gran Tornado (Burzaco)", "2015", "Carga, descarga y planificación de recorridos mayoristas."],
-    ["Jóvenes Profesionales", "Maan S.R.L.", "Jun 2014 – Dic 2014", "Trámites ante Aduana, UTV y SENASA; Sistema Informático María y carga de DJAIs."],
+    ["Jóvenes Profesionales", "Maan S.R.L.", "Jun 2014 – Dic 2014", "Trámites ante Aduana, UTV y SENASA; Sistema Informático María y carga de pre autorizaciones de importación (DJAIs)."],
   ],
 
   /* ---------- 6. PLANILLA DEMO DE CARGAS (datos ficticios) ---------- */
@@ -86,7 +87,6 @@ window.SITE = {
   ROWS: [
     ["OP-2401", "Retail Ezeiza", "Aéreo", "IC04", "ETA 22/12", "En tránsito", "Monitorear arribo y preparar documentación"],
     ["OP-2402", "Cuenta Industrial A", "Marítimo", "IC04", "ETA 19/12", "Arribado", "Validar BL y solicitar turno de descarga"],
-    ["OP-2403", "Automotriz B", "Terrestre", "Permiso de Embarque", "Cut-off 20/12", "Oficializado", "Confirmar ingreso a terminal antes del cut-off"],
     ["OP-2404", "Cuenta Industrial A", "Marítimo", "IT14", "ETA 27/12", "En tránsito", "Controlar plazo de tránsito"],
     ["OP-2405", "Retail Ezeiza", "Aéreo", "IC06", "ETA 18/12", "Liberado", "Coordinar retiro y cierre del legajo"],
     ["OP-2406", "Automotriz B", "Terrestre", "COD", "Cut-off 23/12", "Oficializado", "Cargar COD ante entidad certificante"],
@@ -98,7 +98,7 @@ window.SITE = {
   /* ---------- 7. HABILIDADES, EDUCACIÓN Y CURSOS ---------- */
   // [ título del grupo, [ítems...] ]
   SKILLS: [
-    ["Sistemas aduaneros", ["KIT María", "SINTIA", "SIDOM", "MI SIM", "Malvina ATA"]],
+    ["Sistemas aduaneros", ["KIT María", "SINTIA", "SIDOM", "MISIM", "Malvina ATA"]],
     ["Herramientas de gestión", ["Excel", "Google Sheets", "DUX", "Paquete Office", "Herramientas de Google", "IA aplicada a cargas masivas (SIDOM)"]],
     ["Idioma", ["Inglés intermedio (B1)"]],
   ],
