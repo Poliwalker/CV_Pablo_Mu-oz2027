@@ -13,7 +13,7 @@ window.SITE = {
   /* ---------- 1. ENLACES Y CONTACTO ---------- */
 
   // PDF del CV: subí tu archivo a la raíz del repositorio con el nombre cv.pdf
-  CV_URL: "./cv.pdf",
+  CV_URL: "./cv-pablo-daniel-munoz2027.pdf",
   CV_FILENAME: "CV_Pablo_Daniel_Muñoz.pdf", // nombre con el que se descarga
 
   LINKEDIN: "https://www.linkedin.com/in/pablo-muñoz-828bb1372",
